@@ -7,5 +7,6 @@
 - Upstream source (reference only): `obra/superpowers`
 - PR target: this repository's own `main` branch only.
 - Upstream PR: **NOT OPENED**.
-- Scope: documentation-only lineage record; no runtime integration or deployment claim.
+- Upstream license: MIT, verified from upstream LICENSE: https://github.com/obra/superpowers/blob/main/LICENSE.
+- Scope: documentation-only lineage record; no source code or original README changed.
 - State at creation: OPEN / UNMERGED.
